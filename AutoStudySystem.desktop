@@ -1,9 +1,9 @@
 [Desktop Entry]
 Type=Application
-Name=StudyAI
+Name=Auto Study System
 Comment=Focus timer with webcam monitor and Arduino display
-Exec=/home/pi/StudyAI/run_studyai.sh --fullscreen
-Path=/home/pi/StudyAI
+Exec=/home/pi/AutoStudySystem/run_auto_study.sh --fullscreen
+Path=/home/pi/AutoStudySystem
 Icon=accessories-clock
 Terminal=false
 Categories=Education;

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""StudyAI GUI: touch-friendly front end for Raspberry_Compatible_Code.py.
+"""Auto Study System GUI: touch-friendly front end for Raspberry_Compatible_Code.py.
 
 Same detection and alarm rules as Raspberry_Compatible_Code.py:
     * YOLO looks for person / cell phone / book / laptop / tablet, each with
@@ -29,7 +29,7 @@ Windows test:   pip install opencv-python ultralytics pyserial
 Raspberry Pi 5: sudo apt install -y python3-tk python3-serial python3-opencv
                 (venv with --system-site-packages) pip install ultralytics
                 sudo usermod -aG dialout $USER   # then log out/in
-                ./run_studyai.sh --fullscreen
+                ./run_auto_study.sh --fullscreen
 
 Options: --port COM8 | /dev/ttyACM0, --camera 1, --minutes 45, --no-camera.
 Keys: Space = start/pause, A = silence alarm, F11 = fullscreen,
@@ -543,7 +543,7 @@ class StudyApp:
                         foreground=FG, arrowcolor=FG)
 
     def _build_layout(self):
-        self.root.title("StudyAI")
+        self.root.title("Auto Study System")
         self.root.geometry("800x480")
         self.root.minsize(640, 400)
         self.root.columnconfigure(0, weight=1)
@@ -1158,7 +1158,7 @@ class StudyApp:
 
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="StudyAI GUI")
+    parser = argparse.ArgumentParser(description="Auto Study System")
     parser.add_argument("--port", help="Arduino serial port, e.g. COM8 or /dev/ttyACM0 "
                                        "(default: auto-detect)")
     parser.add_argument("--camera", type=int, default=CAMERA_INDEX, help="webcam index")

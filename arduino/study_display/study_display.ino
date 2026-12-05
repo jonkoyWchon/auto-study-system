@@ -1,5 +1,5 @@
 /*
-  StudyAI Arduino: extends the team's A.S.S_arduino.ino (buzzer on pin 8) with
+  Auto Study System Arduino: extends the team's A.S.S_arduino.ino (buzzer on pin 8) with
   a 4-digit 7-segment display and an LED. Same serial format, same baud rate,
   so it works with both study_gui.py and Raspberry_Compatible_Code.py.
 

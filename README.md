@@ -1,12 +1,12 @@
-# StudyAI GUI
+# Auto Study System
 
 A touchscreen study timer for a Raspberry Pi 5 that uses a webcam and YOLO to
 notice when you pick up your phone. It drives an Arduino with a 4-digit
 7-segment display, a buzzer and an LED. Time spent distracted is subtracted
 from your next break.
 
-This repository is my part of a group final project for **IT 254**: the
-desktop GUI and the Arduino display sketch. The phone
+This repository is my part of **Auto Study System**, a group final project
+for IT 254: the desktop GUI and the Arduino display sketch. The phone
 detection rules come from my group's original command-line script (see
 [Credits](#credits)).
 
@@ -89,12 +89,12 @@ python3 -m venv --system-site-packages .venv
 source .venv/bin/activate
 pip install ultralytics
 sudo usermod -aG dialout $USER   # serial port access; log out and back in
-./run_studyai.sh --fullscreen
+./run_auto_study.sh --fullscreen
 ```
 
 The YOLO model (`yolo11n.pt`) downloads automatically on the first run.
-`StudyAI.desktop` adds a menu shortcut. It assumes the repo is in
-`/home/pi/StudyAI`, so edit the paths in it if yours is elsewhere.
+`AutoStudySystem.desktop` adds a menu shortcut. It assumes the repo is in
+`/home/pi/AutoStudySystem`, so edit the paths in it if yours is elsewhere.
 
 ## Usage
 
@@ -147,8 +147,8 @@ object, delays, smoothing, baud rate).
 |---|---|
 | `study_gui.py` | The GUI application |
 | `arduino/study_display/study_display.ino` | Arduino sketch: display, buzzer, LED |
-| `run_studyai.sh` | Pi launcher (uses `.venv` if present) |
-| `StudyAI.desktop` | Pi menu shortcut |
+| `run_auto_study.sh` | Pi launcher (uses `.venv` if present) |
+| `AutoStudySystem.desktop` | Pi menu shortcut |
 | `requirements.txt` | Python packages |
 | `docs/` | Screenshots |
 
