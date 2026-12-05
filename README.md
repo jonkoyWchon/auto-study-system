@@ -5,10 +5,11 @@ notice when you pick up your phone. It drives an Arduino with a 4-digit
 7-segment display, a buzzer and an LED. Time spent distracted is subtracted
 from your next break.
 
-This repository is my part of **Auto Study System**, a group final project
-for IT 254: the desktop GUI and the Arduino display sketch. The phone
-detection rules come from my group's original command-line script, and the
-break system idea came from another group member (see [Credits](#credits)).
+This repository is my part of **Auto Study System**, a six-person group
+final project for IT 254: implementing the desktop GUI, plus the Arduino
+display sketch. The phone detection rules come from the team's original
+command-line script, and the break system idea came from another team member
+(see [Credits](#credits)).
 
 ![Studying, session 2 of 4](docs/session.png)
 
@@ -164,14 +165,18 @@ object, delays, smoothing, baud rate).
 
 ## Credits
 
+**Auto Study System team (IT 254):** Nathan P., Leo L., Josh K., Domnick T.,
+Jonathan N. and Morgan M. Everyone contributed to the project as a whole.
+
+- **Nathan P. (this repository):** implemented the GUI: study sessions,
+  the break system, results and CSV log, Arduino port handling, detection
+  smoothing and running YOLO in the background, plus the display/LED
+  Arduino sketch.
 - **Phone detection rules** (overlap check, confidence threshold per object,
   distraction and alarm timing) and the original Arduino serial format come
-  from my IT 254 group's `Raspberry_Compatible_Code.py` and `A.S.S_arduino.ino`.
+  from the team's `Raspberry_Compatible_Code.py` and `A.S.S_arduino.ino`.
 - **Break system idea** (taking distracted time off the break) came from
-  another member of my group; I implemented it in the GUI.
-- **My part:** this GUI (study sessions, implementing the break system,
-  results and CSV log, Arduino port handling, detection smoothing, running
-  YOLO in the background) and the display/LED Arduino sketch.
+  another team member; I implemented it in the GUI.
 - Libraries: [Ultralytics YOLO](https://github.com/ultralytics/ultralytics),
   [OpenCV](https://opencv.org/), [pySerial](https://github.com/pyserial/pyserial),
   [TM1637 Arduino library](https://github.com/avishorp/TM1637).
