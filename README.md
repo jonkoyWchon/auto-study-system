@@ -7,8 +7,8 @@ from your next break.
 
 This repository is my part of **Auto Study System**, a group final project
 for IT 254: the desktop GUI and the Arduino display sketch. The phone
-detection rules come from my group's original command-line script (see
-[Credits](#credits)).
+detection rules come from my group's original command-line script, and the
+break system idea came from another group member (see [Credits](#credits)).
 
 ![Studying, session 2 of 4](docs/session.png)
 
@@ -167,9 +167,11 @@ object, delays, smoothing, baud rate).
 - **Phone detection rules** (overlap check, confidence threshold per object,
   distraction and alarm timing) and the original Arduino serial format come
   from my IT 254 group's `Raspberry_Compatible_Code.py` and `A.S.S_arduino.ino`.
-- **My part:** this GUI (sessions, breaks and break penalty, results and CSV
-  log, Arduino port handling, detection smoothing, running YOLO in the
-  background) and the display/LED Arduino sketch.
+- **Break system idea** (taking distracted time off the break) came from
+  another member of my group; I implemented it in the GUI.
+- **My part:** this GUI (study sessions, implementing the break system,
+  results and CSV log, Arduino port handling, detection smoothing, running
+  YOLO in the background) and the display/LED Arduino sketch.
 - Libraries: [Ultralytics YOLO](https://github.com/ultralytics/ultralytics),
   [OpenCV](https://opencv.org/), [pySerial](https://github.com/pyserial/pyserial),
   [TM1637 Arduino library](https://github.com/avishorp/TM1637).
