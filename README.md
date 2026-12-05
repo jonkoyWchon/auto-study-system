@@ -177,6 +177,8 @@ Jonathan N. and Morgan M. Everyone contributed to the project as a whole.
   from the team's `Raspberry_Compatible_Code.py` and `A.S.S_arduino.ino`.
 - **Break system idea** (taking distracted time off the break) came from
   another team member; I implemented it in the GUI.
+- **AI assistance:** the code and documentation in this repository were
+  developed with help from Claude (Anthropic), an AI assistant.
 - Libraries: [Ultralytics YOLO](https://github.com/ultralytics/ultralytics),
   [OpenCV](https://opencv.org/), [pySerial](https://github.com/pyserial/pyserial),
   [TM1637 Arduino library](https://github.com/avishorp/TM1637).
