@@ -1,0 +1,6 @@
+# Keep Unix line endings for files that run on the Raspberry Pi
+*.sh      text eol=lf
+*.desktop text eol=lf
+*.py      text eol=lf
+*.ino     text eol=lf
+*.png     binary
