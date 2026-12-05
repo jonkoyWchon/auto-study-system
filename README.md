@@ -7,9 +7,9 @@ from your next break.
 
 This repository is my part of **Auto Study System**, a six-person group
 final project for IT 254: implementing the desktop GUI, plus the Arduino
-display sketch. The phone detection rules come from the team's original
-command-line script, and the break system idea came from another team member
-(see [Credits](#credits)).
+display sketch. It builds on the team's work: Josh K.'s original detection
+code, Jonathan N.'s circuit and Arduino code, Leo L.'s break system design,
+and Morgan M.'s Raspberry Pi setup (see [Credits](#credits)).
 
 ![Studying, session 2 of 4](docs/session.png)
 
@@ -160,23 +160,24 @@ object, delays, smoothing, baud rate).
 - Detection only checks whether the phone *overlaps* the person, so a phone
   lying on the desk in front of you can count. A pose model could check
   whether it's actually in your hand.
-- Tested with simulated detections on Windows; real-hardware tuning on the Pi
-  is still in progress.
+- Detection settings (confidence thresholds, smoothing, delays) may need
+  tuning for a different camera angle or lighting.
 
 ## Credits
 
-**Auto Study System team (IT 254):** Nathan P., Leo L., Josh K., Domnick T.,
-Jonathan N. and Morgan M. Everyone contributed to the project as a whole.
+Auto Study System was a group effort by the IT 254 team: **Nathan P., Leo L.,
+Josh K., Domnick T., Jonathan N. and Morgan M.** Everyone helped get the full
+system up and running when we tested it on the Raspberry Pi.
 
-- **Nathan P. (this repository):** implemented the GUI: study sessions,
-  the break system, results and CSV log, Arduino port handling, detection
-  smoothing and running YOLO in the background, plus the display/LED
-  Arduino sketch.
-- **Phone detection rules** (overlap check, confidence threshold per object,
-  distraction and alarm timing) and the original Arduino serial format come
-  from the team's `Raspberry_Compatible_Code.py` and `A.S.S_arduino.ino`.
-- **Break system idea** (taking distracted time off the break) came from
-  another team member; I implemented it in the GUI.
+| Team member | Main contributions |
+|---|---|
+| **Nathan P.** | Original study system idea (with Leo); implemented the GUI in this repository (study sessions, the break system, results and CSV log, Arduino port handling, detection smoothing, running YOLO in the background) and the display/LED version of the Arduino sketch |
+| **Leo L.** | Original study system idea (with Nathan); came up with the break system and laid out how it should work |
+| **Josh K.** | Wrote the original detection code before the GUI (`Raspberry_Compatible_Code.py`: phone/person overlap check, confidence threshold per object, distraction and alarm timing), plus tweaks along the way |
+| **Jonathan N.** | Hardware: built the circuit and wrote the original Arduino code (`A.S.S_arduino.ino`, including the serial format), which the GUI and display sketch build on |
+| **Morgan M.** | Raspberry Pi setup and troubleshooting; got the visual tracker and the YOLO model running on the Pi |
+| **Domnick T.** | Team member; helped bring up and test the system on the Pi |
+
 - **AI assistance:** the code and documentation in this repository were
   developed with help from Claude (Anthropic), an AI assistant.
 - Libraries: [Ultralytics YOLO](https://github.com/ultralytics/ultralytics),
